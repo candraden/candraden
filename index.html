@@ -1,48 +1,503 @@
 <!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Deni Candra Setiawan</title>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css"></head>
-<body><main class="phone">
-<header class="hero"><img src="assets/images/wajah.jpeg" alt="Foto Deni Candra Setiawan">
-<h1>Deni Candra</h1><p class="role">Product &amp; Project Management</p>
-<p>Building ideas into digital experiences.</p><div class="social"><a href="https://www.instagram.com/dcs_148" aria-label="Instagram" target="_blank" rel="noopener" class="ig"><i class="fab fa-instagram"></i></a><a href="https://www.linkedin.com/in/deni-candra-18aa9b27a" aria-label="LinkedIn" target="_blank" rel="noopener" class="in"><i class="fab fa-linkedin-in"></i></a><a href="https://github.com/candraden" aria-label="GitHub" target="_blank" rel="noopener" class="gh"><i class="fab fa-github"></i></a><a href="https://www.tiktok.com/@alfaq1r_" aria-label="TikTok" target="_blank" rel="noopener" class="tt"><i class="fab fa-tiktok"></i></a><a href="https://www.facebook.com/profile.php?id=100084016583948" aria-label="Facebook" target="_blank" rel="noopener" class="fb"><i class="fab fa-facebook-f"></i></a></div></header>
-<div class="content">
-<nav aria-label="Menu utama">
-  <details><summary class="card"><i class="fas fa-user"></i><span><b>Tentang Saya</b><small>Profil dan pengalaman</small></span><i class="fas fa-chevron-down"></i></summary>
-<div class="panel"><section id="tentang">
-    
-    <p>Saya mahasiswa Informatika semester 5 di Universitas La Tansa Mashiro. Berawal dari Rekayasa Perangkat Lunak, ketertarikan saya berkembang ke Product dan Project Management, Desain Grafis, serta Digital Marketing.</p>
-    <p>Saya Ketua Himpunan Mahasiswa Informatika periode 2025–2026 dan mentor PKKMB pada 2025 dan 2026. Di luar itu, saya belajar fotografi dan desain grafis.</p>
-    <p>Bagi saya, teknologi bukan hanya soal bagaimana sesuatu dibangun, tetapi juga mengapa perlu dibangun dan apa dampaknya.</p>
-  </section></div></details>
-<details><summary class="card"><i class="fas fa-rocket"></i><span><b>Project</b><small>SIMBA, Hijabii, SI HIMA</small></span><i class="fas fa-chevron-down"></i></summary>
-<div class="panel"><section id="project">
-    
-    <article>
-      <h3>SIMBA</h3>
-      <div><p>Absensi, materi, dan informasi PKKMB yang tadinya manual disatukan dalam satu sistem, sehingga panitia dan mentor lebih mudah memantau.</p>
-      <p class="muted">Koordinator project dan pengembang backend, tim. Laravel 12.</p></div>
-    </article>
-    <article>
-      <h3>Hijabii by Intan</h3>
-      <div><p>Toko online untuk memindahkan pesanan dari chat WhatsApp yang sering terlewat.</p>
-      <p class="muted">Full-stack, dikerjakan sendiri. HTML, CSS, JavaScript, Supabase.</p></div>
-    </article>
-    <article>
-      <h3>Sistem Informasi HIMA Informatika</h3>
-      <div><p>Kegiatan, absensi keaktifan, sertifikat peserta, dan data kepengurusan dalam satu website.</p>
-      <p class="muted">Penyusun PRD dan deployment. Dikembangkan Divisi Informasi dan Website.</p></div>
-    </article>
-  </section></div></details>
-
-<details><summary class="card"><i class="fas fa-award"></i><span><b>Sertifikat</b><small>Pelatihan dan pencapaian</small></span><i class="fas fa-chevron-down"></i></summary>
-<div class="panel"><section><p>Persiapan Sertifikasi Digital Marketing, Intermediate, Karirnex, November 2026.</p><figure><img src="assets/images/poster.jpeg" alt="Lomba Poster Nasional" loading="lazy"><figcaption>Lomba Poster Nasional</figcaption></figure><figure><img src="assets/images/foto.jpeg" alt="Photography Nikon x IM3" loading="lazy"><figcaption>Photography Nikon x IM3</figcaption></figure><figure><img src="assets/images/cs.jpeg" alt="Customer Service" loading="lazy"><figcaption>Customer Service</figcaption></figure></section></div></details>
-<a class="card" href="files/deni-candra-cv.pdf" download><i class="fas fa-file-arrow-down"></i><span><b>Unduh CV</b><small>Versi PDF</small></span><i class="fas fa-chevron-right"></i></a>
-</nav>
-<section class="box"><h2>Mari berkolaborasi</h2><p>Terbuka untuk kesempatan magang</p>
-<a class="btn" href="mailto:candradeni598@gmail.com">Kirim email</a></section>
-<footer>© 2026 Deni Candra Setiawan</footer>
-</div>
-</main></body></html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Deni Candra Setiawan</title>
+    <link rel="icon" type="image/svg+xml" href="/mirror_selfie_favicon.svg" />
+    <script>
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem("tema") || "dark";
+      } catch (e) {}
+    </script>
+    <meta
+      name="description"
+      content="Portfolio Deni Candra Setiawan"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <div class="m">
+      <div class="mode" role="group" aria-label="Tema">
+        <button type="button" data-set="light" aria-label="Mode terang">
+          <i class="fa-regular fa-sun"></i></button
+        ><button type="button" data-set="dark" aria-label="Mode gelap">
+          <i class="fa-regular fa-moon"></i>
+        </button>
+      </div>
+      <main class="phone">
+        <header class="hero">
+          <img src="assets/images/wajah.jpeg" alt="Foto Deni Candra Setiawan" />
+          <h1>Deni Candra Setiawan</h1>
+          <p>
+            Saya senang mengubah ide menjadi solusi digital melalui teknologi, kreativitas, dan
+            pemecahan masalah.</p>
+            Mahasiswa Informatika · Rangkasbitung, Banten.
+          </p>
+          <div class="social">
+            <a
+              href="https://www.instagram.com/dcs_148"
+              aria-label="Instagram"
+              target="_blank"
+              rel="noopener"
+              class="ig"
+              ><i class="fab fa-instagram"></i></a
+            ><a
+              href="https://www.linkedin.com/in/deni-candra-18aa9b27a"
+              aria-label="LinkedIn"
+              target="_blank"
+              rel="noopener"
+              class="in"
+              ><i class="fab fa-linkedin-in"></i></a
+            ><a
+              href="https://github.com/candraden"
+              aria-label="GitHub"
+              target="_blank"
+              rel="noopener"
+              class="gh"
+              ><i class="fab fa-github"></i></a
+            ><a
+              href="https://www.tiktok.com/@alfaq1r_"
+              aria-label="TikTok"
+              target="_blank"
+              rel="noopener"
+              class="tt"
+              ><i class="fab fa-tiktok"></i></a
+            ><a
+              href="https://www.facebook.com/profile.php?id=100084016583948"
+              aria-label="Facebook"
+              target="_blank"
+              rel="noopener"
+              class="fb"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+          </div>
+        </header>
+        <div class="content">
+          <nav aria-label="Menu utama">
+            <details>
+              <summary class="card">
+                <i class="fas fa-rocket"></i
+                ><span><b>Portofolio / Proyek</b><small>Karya dan Pengalaman</small></span
+                ><i class="fas fa-chevron-down"></i>
+              </summary>
+              <div class="panel">
+                <section>
+                  <article>
+                    <h3>SIMBA</h3>
+                    <div>
+                      <p>
+                        Absensi, materi, dan informasi PKKMB yang tadinya manual disatukan dalam
+                        satu sistem, sehingga panitia dan mentor lebih mudah memantau.
+                      </p>
+                      <p class="muted">
+                        Koordinator project dan pengembang backend, tim. Laravel 12.
+                      </p>
+                    </div>
+                  </article>
+                  <article>
+                    <h3>Hijabii by Intan</h3>
+                    <div>
+                      <p>
+                        Toko online untuk memindahkan pesanan dari chat WhatsApp yang sering
+                        terlewat.
+                      </p>
+                      <p class="muted">
+                        Full-stack, dikerjakan sendiri. HTML, CSS, JavaScript, Supabase.
+                      </p>
+                    </div>
+                  </article>
+                  <article>
+                    <h3>Sistem Informasi HIMA Informatika</h3>
+                    <div>
+                      <p>
+                        Kegiatan, absensi keaktifan, sertifikat peserta, dan data kepengurusan dalam
+                        satu website.
+                      </p>
+                      <p class="muted">
+                        Penyusun PRD dan deployment. Dikembangkan Divisi Informasi dan Website.
+                      </p>
+                    </div>
+                  </article>
+                </section>
+              </div>
+            </details>
+            <details>
+              <summary class="card">
+                <i class="fas fa-user"></i
+                ><span><b>Tentang Saya</b><small>Profil dan pengalaman</small></span
+                ><i class="fas fa-chevron-down"></i>
+              </summary>
+              <div class="panel">
+                <section>
+                  <p>
+                    Saya mahasiswa Informatika semester 5 di Universitas La Tansa Mashiro. Berawal
+                    dari Rekayasa Perangkat Lunak, ketertarikan saya berkembang ke Product dan
+                    Project Management, UI/UX, serta Digital Marketing.
+                  </p>
+                  <p>
+                    Saya Ketua Himpunan Mahasiswa Informatika periode 2025–2026 dan mentor PKKMB
+                    pada 2025 dan 2026. Di luar itu, saya belajar fotografi dan desain grafis.
+                  </p>
+                  <p>
+                    Bagi saya, teknologi bukan hanya soal bagaimana sesuatu dibangun, tetapi juga
+                    mengapa perlu dibangun dan apa dampaknya.
+                  </p>
+                </section>
+              </div>
+            </details>
+            <details>
+              <summary class="card">
+                <i class="fas fa-award"></i
+                ><span><b>Sertifikat</b><small>Pelatihan dan pencapaian</small></span
+                ><i class="fas fa-chevron-down"></i>
+              </summary>
+              <div class="panel">
+                <section>
+                  <p>
+                    Persiapan Sertifikasi Digital Marketing, Intermediate, Karirnex, November 2026.
+                  </p>
+                  <figure>
+                    <img
+                      src="assets/images/poster.jpeg"
+                      alt="Lomba Poster Nasional"
+                      loading="lazy"
+                    />
+                    <figcaption>Lomba Poster Nasional</figcaption>
+                  </figure>
+                  <figure>
+                    <img
+                      src="assets/images/foto.jpeg"
+                      alt="Photography Nikon x IM3"
+                      loading="lazy"
+                    />
+                    <figcaption>Photography Nikon x IM3</figcaption>
+                  </figure>
+                  <figure>
+                    <img src="assets/images/cs.jpeg" alt="Customer Service" loading="lazy" />
+                    <figcaption>Customer Service</figcaption>
+                  </figure>
+                </section>
+              </div>
+            </details>
+            <a class="card" href="files/deni-candra-cv.pdf" download
+              ><i class="fas fa-file-arrow-down"></i
+              ><span><b>Unduh CV</b><small>Versi PDF</small></span
+              ><i class="fas fa-chevron-right"></i
+            ></a>
+          </nav>
+          <footer class="cta-foot">
+            <div class="f-copy">
+              <b>© 2026 Deni Candra Setiawan</b>
+              <p>Terus belajar, berkarya, dan berkembang ✨</p>
+            </div>
+            <div class="f-text">
+              <h2>Ada ide menarik? <span>Mari wujudkan bersama.</span></h2>
+              <p>Saya siap belajar, berkontribusi, dan berkolaborasi.</p>
+            </div>
+            <div class="f-act">
+              <a class="btn" href="mailto:candradeni598@gmail.com"
+                ><i class="fas fa-paper-plane"></i> Mulai ngobrol <i class="fas fa-arrow-right"></i
+              ></a>
+              <div class="social">
+                <a
+                  href="https://www.instagram.com/dcs_148"
+                  aria-label="Instagram"
+                  target="_blank"
+                  rel="noopener"
+                  class="ig"
+                  ><i class="fab fa-instagram"></i></a
+                ><a
+                  href="https://www.linkedin.com/in/deni-candra-18aa9b27a"
+                  aria-label="LinkedIn"
+                  target="_blank"
+                  rel="noopener"
+                  class="in"
+                  ><i class="fab fa-linkedin-in"></i></a
+                ><a
+                  href="https://github.com/candraden"
+                  aria-label="GitHub"
+                  target="_blank"
+                  rel="noopener"
+                  class="gh"
+                  ><i class="fab fa-github"></i></a
+                ><a
+                  href="https://www.tiktok.com/@alfaq1r_"
+                  aria-label="TikTok"
+                  target="_blank"
+                  rel="noopener"
+                  class="tt"
+                  ><i class="fab fa-tiktok"></i></a
+                ><a
+                  href="https://www.facebook.com/profile.php?id=100084016583948"
+                  aria-label="Facebook"
+                  target="_blank"
+                  rel="noopener"
+                  class="fb"
+                  ><i class="fab fa-facebook-f"></i
+                ></a>
+              </div>
+            </div>
+          </footer>
+        </div>
+      </main>
+    </div>
+    <div class="d">
+      <nav class="bar" aria-label="Menu utama">
+        <a class="brand" href="#beranda">Deni Candra Setiawan</a><a href="#proyek">Portofolio</a
+        ><a href="#tentang">Tentang</a><a href="#pengalaman">Pengalaman</a
+        ><a href="#sertifikat">Sertifikat</a><a href="#keahlian">Keahlian</a
+        ><a href="#kontak">Kontak</a>
+        <div class="mode" role="group" aria-label="Tema">
+          <button type="button" data-set="light" aria-label="Mode terang">
+            <i class="fa-regular fa-sun"></i></button
+          ><button type="button" data-set="dark" aria-label="Mode gelap">
+            <i class="fa-regular fa-moon"></i>
+          </button>
+        </div>
+        <a class="hire" href="mailto:candradeni598@gmail.com">Hubungi</a>
+      </nav>
+      <header class="hero" id="beranda">
+        <div class="wrap">
+          <img class="avatar" src="assets/images/wajah.jpeg" alt="Foto Deni Candra Setiawan" />
+          <div>
+            <h1>Deni Candra Setiawan</h1>
+            <p>
+              Saya senang memahami permasalahan, mengembangkan ide, dan mengubahnya menjadi solusi
+              digital yang bermanfaat.
+            </p>
+            <p><i>Mahasiswa Informatika</i> di Rangkasbitung, Banten</p>
+            <p class="actions">
+              <a class="btn" href="mailto:candradeni598@gmail.com">Hubungi saya</a
+              ><a class="btn ghost" href="#proyek">Lihat proyek</a
+              ><a class="btn ghost" href="files/deni-candra-cv.pdf" download>Unduh CV</a>
+            </p>
+            <div class="social">
+              <a
+                href="https://www.instagram.com/dcs_148"
+                aria-label="Instagram"
+                target="_blank"
+                rel="noopener"
+                class="ig"
+                ><i class="fab fa-instagram"></i><span>Instagram</span></a
+              ><a
+                href="https://www.linkedin.com/in/deni-candra-18aa9b27a"
+                aria-label="LinkedIn"
+                target="_blank"
+                rel="noopener"
+                class="in"
+                ><i class="fab fa-linkedin-in"></i><span>LinkedIn</span></a
+              ><a
+                href="https://github.com/candraden"
+                aria-label="GitHub"
+                target="_blank"
+                rel="noopener"
+                class="gh"
+                ><i class="fab fa-github"></i><span>GitHub</span></a
+              ><a
+                href="https://www.tiktok.com/@alfaq1r_"
+                aria-label="TikTok"
+                target="_blank"
+                rel="noopener"
+                class="tt"
+                ><i class="fab fa-tiktok"></i><span>TikTok</span></a
+              ><a
+                href="https://www.facebook.com/profile.php?id=100084016583948"
+                aria-label="Facebook"
+                target="_blank"
+                rel="noopener"
+                class="fb"
+                ><i class="fab fa-facebook-f"></i><span>Facebook</span></a
+              >
+            </div>
+          </div>
+        </div>
+      </header>
+      <main>
+        <section id="proyek" class="wrap">
+          <h2>Portofolio / Proyek Pekerjaan</h2>
+          <ul class="grid">
+            <li>
+              <div class="shot">
+                <img
+                  src="assets/images/simba.jpg"
+                  alt="Tampilan SIMBA"
+                  loading="lazy"
+                  onerror="this.remove()"
+                /><span>SIMBA</span>
+              </div>
+              <h3>SIMBA</h3>
+              <p>Absensi, materi, dan informasi PKKMB dalam satu sistem.</p>
+              <p class="muted">Koordinator project dan backend (tim) · Laravel 12</p>
+            </li>
+            <li>
+              <div class="shot">
+                <img
+                  src="assets/images/hijabii.jpg"
+                  alt="Tampilan Hijabii by Intan"
+                  loading="lazy"
+                  onerror="this.remove()"
+                /><span>Hijabii by Intan</span>
+              </div>
+              <h3>Hijabii by Intan</h3>
+              <p>Toko online agar pesanan tidak lagi terlewat di chat WhatsApp.</p>
+              <p class="muted">Full-stack mandiri · HTML, CSS, JavaScript, Supabase</p>
+            </li>
+            <li>
+              <div class="shot">
+                <img
+                  src="assets/images/hima.jpg"
+                  alt="Tampilan SI HIMA Informatika"
+                  loading="lazy"
+                  onerror="this.remove()"
+                /><span>SI HIMA Informatika</span>
+              </div>
+              <h3>SI HIMA Informatika</h3>
+              <p>Kegiatan, absensi, sertifikat, dan data pengurus dalam satu website.</p>
+              <p class="muted">
+                Penyusun PRD dan deployment · dikembangkan Divisi Informasi dan Website
+              </p>
+            </li>
+          </ul>
+        </section>
+        <section id="tentang" class="wrap">
+          <h2>Tentang saya</h2>
+          <p>
+            Saya mahasiswa Informatika semester 5 di Universitas La Tansa Mashiro. Berawal dari
+            Rekayasa Perangkat Lunak, ketertarikan saya berkembang ke Product dan Project
+            Management, UI/UX, serta Digital Marketing. Di luar itu, saya belajar fotografi dan
+            desain grafis.
+          </p>
+          <p>
+            Bagi saya, teknologi bukan hanya soal bagaimana sesuatu dibangun, tetapi juga mengapa
+            perlu dibangun dan apa dampaknya.
+          </p>
+        </section>
+        <section id="pengalaman" class="wrap">
+          <h2>Pengalaman</h2>
+          <ol class="time">
+            <li>
+              <p class="role">2025 – 2026</p>
+              <h3>Ketua Himpunan Mahasiswa Informatika</h3>
+              <p>
+                Memimpin organisasi dan program kerja, terlibat dalam seminar Cerdas Digital bersama
+                Indosat Ooredoo Hutchison dan IT Camp 2026, serta menginisiasi digitalisasi
+                himpunan.
+              </p>
+            </li>
+            <li>
+              <p class="role">2025 dan 2026</p>
+              <h3>Mentor PKKMB</h3>
+              <p>Mendampingi mahasiswa baru dan membantu koordinasi dengan panitia.</p>
+            </li>
+            <li>
+              <p class="role">2020 – 2022</p>
+              <h3>Sekretaris Organisasi Pondok Pesantren</h3>
+            </li>
+          </ol>
+          <h2 id="keahlian">Keahlian</h2>
+          <dl>
+            <dt>Produk dan project</dt>
+            <dd>Analisis kebutuhan, penyusunan PRD, koordinasi tim</dd>
+            <dt>Digital marketing (pelatihan)</dt>
+            <dd>Copywriting, media sosial dan KOL, SEO, landing page, Meta Ads</dd>
+            <dt>Tools dan teknis</dt>
+            <dd>Canva, Microsoft Office, dasar PHP, vibe coding</dd>
+          </dl>
+        </section>
+        <section id="sertifikat" class="wrap">
+          <h2>Sertifikat</h2>
+          <p>Persiapan Sertifikasi Digital Marketing, Intermediate, Karirnex, November 2026.</p>
+          <div class="grid">
+            <figure>
+              <img src="assets/images/poster.jpeg" alt="Lomba Poster Nasional" loading="lazy" />
+              <figcaption>Lomba Poster Nasional</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/images/foto.jpeg" alt="Photography Nikon x IM3" loading="lazy" />
+              <figcaption>Photography Nikon x IM3</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/images/cs.jpeg" alt="Customer Service" loading="lazy" />
+              <figcaption>Customer Service</figcaption>
+            </figure>
+          </div>
+        </section>
+      </main>
+      <footer class="cta-foot" id="kontak">
+        <div class="f-copy">
+          <b>© 2026 Deni Candra Setiawan</b>
+          <p>Terus belajar, berkarya, dan berkembang ✨</p>
+        </div>
+        <div class="f-text">
+          <h2>Ada ide menarik? <span>Mari wujudkan bersama.</span></h2>
+          <p>Saya siap belajar, berkontribusi, dan berkolaborasi.</p>
+        </div>
+        <div class="f-act">
+          <a class="btn" href="mailto:candradeni598@gmail.com"
+            ><i class="fas fa-paper-plane"></i> Mulai ngobrol <i class="fas fa-arrow-right"></i
+          ></a>
+          <div class="social">
+            <a
+              href="https://www.instagram.com/dcs_148"
+              aria-label="Instagram"
+              target="_blank"
+              rel="noopener"
+              class="ig"
+              ><i class="fab fa-instagram"></i></a
+            ><a
+              href="https://www.linkedin.com/in/deni-candra-18aa9b27a"
+              aria-label="LinkedIn"
+              target="_blank"
+              rel="noopener"
+              class="in"
+              ><i class="fab fa-linkedin-in"></i></a
+            ><a
+              href="https://github.com/candraden"
+              aria-label="GitHub"
+              target="_blank"
+              rel="noopener"
+              class="gh"
+              ><i class="fab fa-github"></i></a
+            ><a
+              href="https://www.tiktok.com/@alfaq1r_"
+              aria-label="TikTok"
+              target="_blank"
+              rel="noopener"
+              class="tt"
+              ><i class="fab fa-tiktok"></i></a
+            ><a
+              href="https://www.facebook.com/profile.php?id=100084016583948"
+              aria-label="Facebook"
+              target="_blank"
+              rel="noopener"
+              class="fb"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script>
+      const root = document.documentElement,
+        tombol = document.querySelectorAll(".mode button");
+      function tema(t) {
+        root.dataset.theme = t;
+        tombol.forEach((b) => b.setAttribute("aria-pressed", b.dataset.set === t));
+        try {
+          localStorage.setItem("tema", t);
+        } catch (e) {}
+      }
+      tombol.forEach((b) => (b.onclick = () => tema(b.dataset.set)));
+      tema(root.dataset.theme || "dark");
+    </script>
+  </body>
+</html>
